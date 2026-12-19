@@ -1,0 +1,18 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfplan
+crash.log
+
+# Private keys
+*.pem
+*.key
+
+# Ansible
+*.retry
+
+# Secrets
+.env
+*.tfvars
+!terraform/terraform.tfvars.example
